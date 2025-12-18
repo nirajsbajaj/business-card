@@ -1,2 +1,5 @@
 # business-card
-Business card project built as an independent HTML/CSS challenge after completing a Scrimba section.  This project reinforced the difference between understanding code conceptually and applying it in practice, and helped me identify important HTML and CSS nuances that are easy to overlook during tutorials.
+A simple business card built using HTML and CSS as an independent challenge after completing a Scrimba module.
+
+The goal of this project was to practice layout, spacing, and basic styling, and to reinforce the difference between understanding concepts and applying them in practice.
+
